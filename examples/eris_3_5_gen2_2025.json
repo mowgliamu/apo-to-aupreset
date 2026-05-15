@@ -1,0 +1,78 @@
+{
+  "name": "Eris ASR 2025",
+  "source": "eris_2025.txt",
+  "global_gain_db": -5.6,
+  "num_bands": 7,
+  "bands": [
+    {
+      "band_index": 0,
+      "filter_type_apo": "PK",
+      "filter_type_aunband_enum": 0,
+      "frequency_hz": 109.0,
+      "gain_db": -5.14,
+      "q": 1.89,
+      "bandwidth_octaves": 0.7547,
+      "bypassed": false
+    },
+    {
+      "band_index": 1,
+      "filter_type_apo": "PK",
+      "filter_type_aunband_enum": 0,
+      "frequency_hz": 252.0,
+      "gain_db": 3.83,
+      "q": 1.39,
+      "bandwidth_octaves": 1.0167,
+      "bypassed": false
+    },
+    {
+      "band_index": 2,
+      "filter_type_apo": "PK",
+      "filter_type_aunband_enum": 0,
+      "frequency_hz": 424.0,
+      "gain_db": 4.93,
+      "q": 2.95,
+      "bandwidth_octaves": 0.4867,
+      "bypassed": false
+    },
+    {
+      "band_index": 3,
+      "filter_type_apo": "PK",
+      "filter_type_aunband_enum": 0,
+      "frequency_hz": 487.0,
+      "gain_db": -5.14,
+      "q": 2.84,
+      "bandwidth_octaves": 0.5054,
+      "bypassed": false
+    },
+    {
+      "band_index": 4,
+      "filter_type_apo": "PK",
+      "filter_type_aunband_enum": 0,
+      "frequency_hz": 560.0,
+      "gain_db": 5.99,
+      "q": 1.88,
+      "bandwidth_octaves": 0.7586,
+      "bypassed": false
+    },
+    {
+      "band_index": 5,
+      "filter_type_apo": "PK",
+      "filter_type_aunband_enum": 0,
+      "frequency_hz": 1642.0,
+      "gain_db": -5.78,
+      "q": 2.98,
+      "bandwidth_octaves": 0.4819,
+      "bypassed": false
+    },
+    {
+      "band_index": 6,
+      "filter_type_apo": "PK",
+      "filter_type_aunband_enum": 0,
+      "frequency_hz": 8110.0,
+      "gain_db": -7.57,
+      "q": 0.32,
+      "bandwidth_octaves": 3.546,
+      "bypassed": false
+    }
+  ]
+}
